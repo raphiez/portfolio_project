@@ -1,0 +1,69 @@
+<!-- game page, JS assisted by AI -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Surprise | Raphael Ong</title>
+  <meta name="description" content="A small snake game on Raphael Ong's portfolio.">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">RIISETTO</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html#work">Work</a></li>
+          <li><a class="nav-link" href="index.html#about">About</a></li>
+          <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+          <li><a class="nav-link" href="snake.html" aria-current="page">Surprise!</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="game">
+      <div class="game-inner">
+        <h1 class="section-title">Easter Egg Time</h1>
+        <p class="game-hint">Use the arrow keys or WASD to move. Eat the yellow squares and don't hit the walls or yourself.</p>
+
+        <div class="game-score">
+          <span>Score: <span id="score">0</span></span>
+          <span>Best: <span id="best">0</span></span>
+        </div>
+
+        <canvas class="game-board" id="board" width="400" height="400" role="img" aria-label="Snake game board"></canvas>
+
+        <button class="btn btn-primary" id="start-btn" type="button">Start game</button>
+
+        <div class="game-pad">
+          <div class="pad-row">
+            <button class="pad-btn" type="button" data-dir="up" aria-label="Up">&uarr;</button>
+          </div>
+          <div class="pad-row">
+            <button class="pad-btn" type="button" data-dir="left" aria-label="Left">&larr;</button>
+            <button class="pad-btn" type="button" data-dir="down" aria-label="Down">&darr;</button>
+            <button class="pad-btn" type="button" data-dir="right" aria-label="Right">&rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="copyrights">&copy; 2026 Raphael Ong</p>
+  </footer>
+
+  <script src="js/snake.js"></script>
+</body>
+</html>
